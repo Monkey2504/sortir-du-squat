@@ -151,4 +151,7 @@
     <xhtml:link rel="alternate" hreflang="ar" href="https://casa-belgica.vercel.app/ar/preter"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://casa-belgica.vercel.app/preter"/>
   </url>
+  <url>
+    <loc>https://casa-belgica.vercel.app/note</loc>
+  </url>
 </urlset>
