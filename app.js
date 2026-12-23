@@ -71,7 +71,7 @@ const fit=()=>{const w=document.documentElement.clientWidth,m=w<760?'mobile':'de
 const script=src=>new Promise((ok,ko)=>{const s=el('script',{src});s.onload=ok;s.onerror=ko;document.head.append(s)});
 async function start(){
  const m=fit();if(m===mode)return;mode=m;const old=comp&&comp.state;
- await script('/'+m+'.js');const B=window.BOARDS[m];
+ await script(m+'.js');const B=window.BOARDS[m];
  tpl=document.createElement('template');tpl.innerHTML=B.tpl;comp=new (B.make(DCLogic))();
  let lang=(new URLSearchParams(location.search).get('lang')||'').toUpperCase();
  if(!T[lang]){try{lang=localStorage.getItem('sds-lang')}catch(e){}}
