@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://monkey2504.github.io/casa-belgica/sitemap.xml
+Sitemap: https://monkey2504.github.io/sortir-du-squat/sitemap.xml
