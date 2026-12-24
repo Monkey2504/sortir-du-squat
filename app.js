@@ -39,7 +39,7 @@ function draw(){
  const v=comp.renderVals(),f=tpl.content.cloneNode(true),d=document.createElement('div');d.appendChild(f);
  [...d.childNodes].forEach(k=>walk(k,v));morph(root,d);
  const s=comp.state;document.documentElement.lang=s.lang.toLowerCase();try{localStorage.setItem('sds-lang',s.lang)}catch(e){}
- root.querySelectorAll('[data-sds="fil"]').forEach(fil);root.querySelectorAll('[data-sds="insc"]').forEach(insc);
+ root.querySelectorAll('[data-sds="fil"]').forEach(fil);root.querySelectorAll('[data-sds="insc"]').forEach(insc);if(window.SDSGalaxie)root.querySelectorAll('[data-sds="galaxie"]').forEach(b=>SDSGalaxie(b,v,s));
 }
 for(const ev of ['click','input'])root.addEventListener(ev,e=>{let n=e.target;while(n&&n!==root){const f=n._h&&n._h[ev];if(f){f({currentTarget:n,target:e.target,preventDefault(){e.preventDefault()}});return}n=n.parentNode}});
 function el(tag,attrs,...kids){const n=document.createElement(tag);for(const k in attrs||{})k==='style'?n.style.cssText=attrs[k]:n.setAttribute(k,attrs[k]);n.append(...kids);return n}
